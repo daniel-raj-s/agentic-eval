@@ -6,7 +6,7 @@
 [![Python](https://img.shields.io/badge/Python-3.13%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://python.org)
 [![Node](https://img.shields.io/badge/Node.js-24%20LTS-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org)
 [![OWASP LLM](https://img.shields.io/badge/OWASP-Top%2010%20LLM%20Security-orange?style=flat-square)](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
-[![Live Portfolio](https://img.shields.io/badge/Portfolio-daniel--raj--s.github.io-00f2fe?style=flat-square&logo=github)](https://daniel-raj-s.github.io/portfolio/)
+[![Live Portfolio](https://img.shields.io/badge/Portfolio-danielraj.is--a.dev-00f2fe?style=flat-square&logo=github)](https://danielraj.is-a.dev/)
 
 An end-to-end evaluation harness for a tool-calling customer-support agent. It
 combines **DeepEval** semantic metrics, **Promptfoo** deterministic/security
